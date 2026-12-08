@@ -31,6 +31,7 @@ Handoff document: what is done, what was decided, what comes next.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no brand clause found on https://www.aidot.com ; logo from the site header (https://pre-cdn-aidot-shop.arnoo.com/static/version1715042787/frontend/Silk/aidot/en_US/images/logo.svg); holder legal name not found
 - Version 0.1.0 set by hand (package.json, lock, manifest, docker_image).
 - Reference: python-aidot 0.3.59 (MIT, Aidot Development Team, the maker; last
   commit 0df6e4d, 2026-09-30); licence read in its `LICENSE`; ported to

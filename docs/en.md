@@ -133,3 +133,5 @@ the lights to add, and every Off held.
   again): the list is read again from the cloud (a minute apart at least, then twice that each time the key did not change).
 - Nothing in Discover: only the lights with a local key are listed (Wi-Fi
   lights of the AiDot app, in a home you own).
+
+AiDot and its logo are trademarks of AiDot. This integration is unofficial and is not affiliated with, endorsed or sponsored by AiDot.

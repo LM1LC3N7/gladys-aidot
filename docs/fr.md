@@ -143,3 +143,5 @@ réseau, les lumières à ajouter, et chaque arrêt gardé.
 - Rien dans Découverte : seules les lumières qui ont une clé locale y figurent
   (lumières Wi-Fi de l’application AiDot, dans une maison dont vous êtes
   propriétaire).
+
+AiDot et son logo sont des marques de AiDot. Cette intégration est non officielle, sans lien avec AiDot ni approuvée par AiDot.

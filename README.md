@@ -40,3 +40,5 @@ node scripts/cover.mjs cover.png
 
 Licence: Apache-2.0 (see `LICENSE`); third-party notices in
 `THIRD_PARTY_NOTICES.md`.
+
+AiDot and its logo are trademarks of AiDot. This integration is unofficial and is not affiliated with, endorsed or sponsored by AiDot.
